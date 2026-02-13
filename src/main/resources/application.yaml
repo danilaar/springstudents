@@ -1,0 +1,18 @@
+spring:
+  profiles.active: prod
+  datasource:
+    url: jdbc:postgresql://localhost:5432/student_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update #че делать при запуске. (create при создании)
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true #отображать в консоли
+    properties:
+      hibernate:
+        format_sql: true #форматирование скл запросов
+
+
